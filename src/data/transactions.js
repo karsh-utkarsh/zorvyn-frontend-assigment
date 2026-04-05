@@ -1,0 +1,63 @@
+// src/data/transactions.js
+// Seed data — used as initial state when localStorage is empty
+
+export const SEED_TRANSACTIONS = [
+  { id: 1,  desc: 'Salary – March',         amount: 85000, type: 'income',  category: 'Salary',        date: '2024-03-01' },
+  { id: 2,  desc: 'Swiggy Dinner',           amount: 420,   type: 'expense', category: 'Food',          date: '2024-03-02' },
+  { id: 3,  desc: 'Zomato Lunch',            amount: 350,   type: 'expense', category: 'Food',          date: '2024-03-04' },
+  { id: 4,  desc: 'Netflix Subscription',    amount: 649,   type: 'expense', category: 'Entertainment', date: '2024-03-05' },
+  { id: 5,  desc: 'Uber Ride',               amount: 280,   type: 'expense', category: 'Transport',     date: '2024-03-06' },
+  { id: 6,  desc: 'Freelance – UI Design',   amount: 18000, type: 'income',  category: 'Freelance',     date: '2024-03-07' },
+  { id: 7,  desc: 'BigBasket Grocery',       amount: 2340,  type: 'expense', category: 'Food',          date: '2024-03-09' },
+  { id: 8,  desc: 'Electricity Bill',        amount: 1800,  type: 'expense', category: 'Utilities',     date: '2024-03-10' },
+  { id: 9,  desc: 'Myntra – Kurta',          amount: 1299,  type: 'expense', category: 'Shopping',      date: '2024-03-12' },
+  { id: 10, desc: 'Apollo Pharmacy',         amount: 530,   type: 'expense', category: 'Health',        date: '2024-03-13' },
+  { id: 11, desc: 'SIP – Mutual Fund',       amount: 5000,  type: 'expense', category: 'Investment',    date: '2024-03-14' },
+  { id: 12, desc: 'Salary – April',          amount: 85000, type: 'income',  category: 'Salary',        date: '2024-04-01' },
+  { id: 13, desc: 'Starbucks Coffee',        amount: 480,   type: 'expense', category: 'Food',          date: '2024-04-02' },
+  { id: 14, desc: 'Amazon Shopping',         amount: 3200,  type: 'expense', category: 'Shopping',      date: '2024-04-03' },
+  { id: 15, desc: 'Ola Ride',               amount: 190,   type: 'expense', category: 'Transport',     date: '2024-04-05' },
+  { id: 16, desc: 'Prime Video',             amount: 299,   type: 'expense', category: 'Entertainment', date: '2024-04-06' },
+  { id: 17, desc: 'Freelance – Logo Design', amount: 8000,  type: 'income',  category: 'Freelance',     date: '2024-04-08' },
+  { id: 18, desc: 'Water Bill',              amount: 450,   type: 'expense', category: 'Utilities',     date: '2024-04-09' },
+  { id: 19, desc: 'Gym Membership',          amount: 1500,  type: 'expense', category: 'Health',        date: '2024-04-10' },
+  { id: 20, desc: 'Salary – May',            amount: 85000, type: 'income',  category: 'Salary',        date: '2024-05-01' },
+  { id: 21, desc: 'Dominos Pizza',           amount: 620,   type: 'expense', category: 'Food',          date: '2024-05-03' },
+  { id: 22, desc: 'Flipkart Electronics',    amount: 4500,  type: 'expense', category: 'Shopping',      date: '2024-05-05' },
+  { id: 23, desc: 'IRCTC Train Ticket',      amount: 1200,  type: 'expense', category: 'Transport',     date: '2024-05-07' },
+  { id: 24, desc: 'Disney+ Hotstar',         amount: 899,   type: 'expense', category: 'Entertainment', date: '2024-05-08' },
+  { id: 25, desc: 'Dividend Income',         amount: 3200,  type: 'income',  category: 'Investment',    date: '2024-05-10' },
+  { id: 26, desc: 'Internet Bill – JIO',     amount: 999,   type: 'expense', category: 'Utilities',     date: '2024-05-12' },
+  { id: 27, desc: 'Medanta Consultation',    amount: 800,   type: 'expense', category: 'Health',        date: '2024-05-15' },
+  { id: 28, desc: 'Salary – June',           amount: 87000, type: 'income',  category: 'Salary',        date: '2024-06-01' },
+  { id: 29, desc: 'Blinkit Order',           amount: 780,   type: 'expense', category: 'Food',          date: '2024-06-02' },
+  { id: 30, desc: 'Freelance – React App',   amount: 22000, type: 'income',  category: 'Freelance',     date: '2024-06-05' },
+  { id: 31, desc: 'Rapido Bike Ride',        amount: 95,    type: 'expense', category: 'Transport',     date: '2024-06-08' },
+  { id: 32, desc: 'Zepto Snacks',            amount: 340,   type: 'expense', category: 'Food',          date: '2024-06-10' },
+  { id: 33, desc: 'Health Insurance',        amount: 4200,  type: 'expense', category: 'Health',        date: '2024-06-12' },
+  { id: 34, desc: 'Salary – July',           amount: 87000, type: 'income',  category: 'Salary',        date: '2024-07-01' },
+  { id: 35, desc: 'BookMyShow Movie',        amount: 650,   type: 'expense', category: 'Entertainment', date: '2024-07-05' },
+  { id: 36, desc: 'D-Mart Grocery',          amount: 2800,  type: 'expense', category: 'Food',          date: '2024-07-07' },
+  { id: 37, desc: 'Nykaa Shopping',          amount: 1800,  type: 'expense', category: 'Shopping',      date: '2024-07-09' },
+  { id: 38, desc: 'Freelance – Branding',    amount: 15000, type: 'income',  category: 'Freelance',     date: '2024-07-11' },
+  { id: 39, desc: 'Gas Cylinder',            amount: 920,   type: 'expense', category: 'Utilities',     date: '2024-07-14' },
+  { id: 40, desc: 'SIP – Index Fund',        amount: 5000,  type: 'expense', category: 'Investment',    date: '2024-07-15' },
+];
+
+export const CATEGORIES = [
+  'Food', 'Shopping', 'Transport', 'Entertainment',
+  'Health', 'Utilities', 'Salary', 'Freelance', 'Investment', 'Other',
+];
+
+export const CATEGORY_META = {
+  Food:          { color: '#EF4444', bg: '#FEE2E2', emoji: '🍕' },
+  Shopping:      { color: '#F59E0B', bg: '#FEF3C7', emoji: '🛍️' },
+  Transport:     { color: '#3B82F6', bg: '#DBEAFE', emoji: '🚗' },
+  Entertainment: { color: '#A855F7', bg: '#F3E8FF', emoji: '🎬' },
+  Health:        { color: '#14B8A6', bg: '#CCFBF1', emoji: '💊' },
+  Utilities:     { color: '#6366F1', bg: '#EEF2FF', emoji: '⚡' },
+  Salary:        { color: '#22C55E', bg: '#DCFCE7', emoji: '💼' },
+  Freelance:     { color: '#10B981', bg: '#D1FAE5', emoji: '💻' },
+  Investment:    { color: '#0EA5E9', bg: '#E0F2FE', emoji: '📈' },
+  Other:         { color: '#94A3B8', bg: '#F1F5F9', emoji: '📦' },
+};
